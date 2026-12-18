@@ -1,0 +1,122 @@
+/*
+Theme Name: SmileCare Astra Child
+Theme URI: https://smilecare.deventtechnology.com/
+Description: Child theme for Astra powering SmileCare Dental Clinic's custom hooks, shortcodes, and Glassy UI styles.
+Author: SmileCare Dev Team
+Template: astra
+Version: 1.0.0
+Text Domain: astra-child
+*/
+
+/* Top Notice Bar rendered via wp_body_open hook */
+.sc-top-notice-bar {
+  position: relative;
+  z-index: 120;
+  background: linear-gradient(90deg, #0f172a, #0f766e, #0284c7);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 9px 16px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.sc-top-notice-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sc-top-notice-badge {
+  display: inline-block;
+  background: rgba(204, 251, 241, 0.2);
+  color: #99f6e4;
+  border: 1px solid rgba(153, 246, 228, 0.45);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sc-top-notice-link {
+  color: #99f6e4 !important;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sc-top-notice-link:hover {
+  color: #ffffff !important;
+}
+
+/* [clinic_hours] Shortcode Card */
+.sc-clinic-hours-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin: 14px 0;
+  box-shadow: 0 10px 28px -12px rgba(15, 23, 42, 0.1);
+}
+
+.sc-clinic-hours-title {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.sc-clinic-hours-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sc-clinic-hours-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+.sc-clinic-hours-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.sc-clinic-hours-day {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.sc-clinic-hours-time {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+@media (max-width: 680px) {
+  .sc-top-notice-bar {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+  .sc-clinic-hours-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+}
